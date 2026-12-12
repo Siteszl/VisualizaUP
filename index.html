@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="referrer" content="no-referrer">
+<title>Vamos criar seu cardápio digital?</title>
+<meta name="claude:search" content="Página da Visualiza para criar cardápio digital para lanchonetes, padarias, salões e outros negócios. Tem mockup de celular, vantagens para a loja, passo a passo e um formulário que abre mensagem pronta no WhatsApp. Visual moderno em creme, azul e dourado (regra 60-30-10), com animações suaves, feito para celular. Tem políticas de privacidade, termos de uso, cookies e reembolso.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#12286a;--blue2:#2447b8;--red:#e03247;--gold:#f0b429;--cream:#fbf4e2;--ink:#101a3a;--card:#fffdf6;--line:#eadcb6;--mut:#5b6486;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--cream:#0c1633;--ink:#fbf4e2;--card:#15245a;--line:#2a3c80;--mut:#aeb8de}}
+:root[data-theme="dark"]{--cream:#0c1633;--ink:#fbf4e2;--card:#15245a;--line:#2a3c80;--mut:#aeb8de}
+html{scroll-behavior:smooth;scroll-padding-top:70px}*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 16px/1.6 'DM Sans',system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;margin:0;letter-spacing:-.02em}
+.wrap{max-width:600px;margin:0 auto;padding:0 22px}
+.top{position:sticky;top:0;z-index:50;padding-top:env(safe-area-inset-top,0px);background:rgba(18,40,106,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;line-height:1.1}
+.logo i{width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,var(--gold),#ffd36b);color:var(--blue);display:grid;place-items:center;font:800 19px Fraunces,serif;font-style:normal}
+.logo small{display:block;font-weight:400;opacity:.7;font-size:11px}
+.pill{background:#fff;color:var(--blue);font-weight:700;font-size:14px;padding:9px 16px;border-radius:99px;text-decoration:none}
+.hero{background:radial-gradient(120% 80% at 85% 10%,#2d54cc 0,transparent 55%),radial-gradient(80% 60% at 0% 100%,#8f1d33 0,transparent 60%),var(--blue);color:#fff;padding:46px 0 90px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:60px;background:var(--cream);border-radius:50% 50% 0 0/100% 100% 0 0}
+.bgfx{position:absolute;inset:0;z-index:1;pointer-events:none}
+.bgfx span{position:absolute;display:block;animation:drift var(--t) ease-in-out infinite alternate}
+.bgfx .w{color:#fff;font:800 var(--s) Fraunces,serif;white-space:nowrap}
+@keyframes drift{to{transform:translate(var(--dx),var(--dy)) rotate(var(--r))}}
+.hero .wrap{position:relative;z-index:2}
+.badge{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:7px 14px;border-radius:99px;font-size:14px}
+.badge b{width:8px;height:8px;border-radius:50%;background:#3ddc84}
+.hero h1{font-size:clamp(42px,12.5vw,66px);font-weight:800;line-height:1;margin:22px 0 18px}
+.hero p{font-size:19px;opacity:.9;max-width:31ch;margin:0 0 28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;background:linear-gradient(180deg,#ffd36b,var(--gold));color:var(--blue);font:700 17px 'DM Sans',sans-serif;padding:16px 28px;border-radius:16px;text-decoration:none;box-shadow:0 10px 24px rgba(240,180,41,.35),inset 0 -3px 0 rgba(0,0,0,.12);transition:transform .15s}
+.btn:active{transform:scale(.97)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.chip:focus-visible,.pill:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.stage{position:relative;margin:46px auto 0;width:250px}
+.phone{background:linear-gradient(160deg,#2a3a73,#0a1230);border-radius:40px;padding:9px;box-shadow:0 40px 60px -10px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.18);transform:rotate(-3deg)}
+.screen{background:#fffaf0;color:#14213d;border-radius:32px;padding:16px 14px;overflow:hidden}
+.sh{display:flex;justify-content:space-between;align-items:center}.sh b{font:800 16px Fraunces,serif}.sh em{font-style:normal;font-size:11px;background:#dff5e6;color:#137a3c;padding:3px 8px;border-radius:99px;font-weight:700}
+.cats{display:flex;gap:6px;margin:12px 0 6px}.cats span{font-size:11px;padding:5px 11px;border-radius:99px;background:#f3e8c6}.cats span:first-child{background:var(--red);color:#fff}
+.item{display:flex;gap:10px;align-items:center;padding:9px 0;border-top:1px solid #efe2b8;font-size:12.5px;font-weight:600}
+.item em{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-style:normal;font-size:23px;background:linear-gradient(135deg,#ffe3a6,#ffc86b)}
+.item div{flex:1;line-height:1.25}.item small{display:block;font-weight:400;color:#7a6a3a;font-size:10.5px}.item strong{color:var(--red)}
+.order{margin-top:10px;background:#1fa855;color:#fff;text-align:center;border-radius:14px;padding:10px;font-size:12.5px;font-weight:700}
+.float{position:absolute;background:#fff;color:var(--ink);border-radius:16px;padding:10px 14px;font-size:12.5px;font-weight:700;box-shadow:0 14px 30px rgba(0,0,0,.28);animation:bob 4s ease-in-out infinite alternate}
+.float small{display:block;font-weight:400;color:#6b7296;font-size:11px}
+.f1{left:-62px;top:70px}.f2{right:-56px;bottom:70px;animation-delay:-2s}
+@keyframes bob{to{transform:translateY(-9px)}}
+.phone{animation:pfloat 6s ease-in-out infinite;transform-origin:50% 60%}
+@keyframes pfloat{0%,100%{transform:rotate(-3deg) translateY(0)}50%{transform:rotate(1.5deg) translateY(-14px)}}
+.screen{position:relative}
+.screen:after{content:"";position:absolute;top:0;bottom:0;width:60px;left:-80px;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-15deg);animation:shine 6s ease-in-out infinite}
+@keyframes shine{0%,55%{left:-80px}85%,100%{left:120%}}
+.cats span{animation:catOn 6s infinite}
+.cats span:nth-child(1){animation-delay:0s}.cats span:nth-child(2){animation-delay:-4s}.cats span:nth-child(3){animation-delay:-2s}
+@keyframes catOn{0%,30%{background:var(--red);color:#fff;transform:scale(1.08)}33.3%,100%{background:#f3e8c6;color:#14213d;transform:scale(1)}}
+.item{animation:itemIn 6s ease-out infinite}
+.screen>div:nth-child(3){animation-delay:0s}.screen>div:nth-child(4){animation-delay:.5s}.screen>div:nth-child(5){animation-delay:1s}
+@keyframes itemIn{0%{opacity:0;transform:translateX(34px)}10%,86%{opacity:1;transform:none}96%,100%{opacity:0;transform:translateX(-24px)}}
+.item em{animation:wig 3s ease-in-out infinite}
+.screen>div:nth-child(4) em{animation-delay:-1s}.screen>div:nth-child(5) em{animation-delay:-2s}
+@keyframes wig{0%,100%{transform:rotate(0) scale(1)}25%{transform:rotate(-9deg) scale(1.1)}75%{transform:rotate(9deg) scale(1.1)}}
+.order{animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1);box-shadow:0 0 0 0 rgba(31,168,85,.55)}50%{transform:scale(1.05);box-shadow:0 0 0 10px rgba(31,168,85,0)}}
+.sh em{animation:blink 2s ease-in-out infinite}
+@keyframes blink{50%{opacity:.45}}
+.f1{animation:popA 6s ease-in-out infinite}.f2{animation:popB 6s ease-in-out infinite}
+@keyframes popA{0%,8%{opacity:0;transform:translateY(14px) scale(.6)}16%{opacity:1;transform:translateY(-6px) scale(1.08)}22%,80%{opacity:1;transform:translateY(0) scale(1)}92%,100%{opacity:0;transform:translateY(-14px) scale(.9)}}
+@keyframes popB{0%,40%{opacity:0;transform:translateY(14px) scale(.6)}48%{opacity:1;transform:translateY(-6px) scale(1.08)}54%,88%{opacity:1;transform:translateY(0) scale(1)}98%,100%{opacity:0;transform:translateY(-14px) scale(.9)}}
+@media (prefers-reduced-motion:reduce){.bgfx span,.float,.phone,.screen:after,.cats span,.item,.item em,.order,.sh em{animation:none!important}html{scroll-behavior:auto}}
+.band{background:var(--gold);color:var(--blue);overflow:hidden;white-space:nowrap;padding:13px 0;font:800 17px Fraunces,serif;transform:rotate(-1.2deg);margin:-6px -10px 0;position:relative;z-index:3}
+.band div{display:inline-block;animation:mq 28s linear infinite}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.band div{animation:none}}
+section{padding:72px 0 0}
+.eyebrow{color:var(--red);font-weight:700;font-size:14px;margin-bottom:10px}
+h2{font-size:clamp(30px,8.5vw,42px);font-weight:800;color:var(--blue2);margin-bottom:14px;line-height:1.05}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h2{color:var(--gold)}}
+:root[data-theme="dark"] h2{color:var(--gold)}
+.lead{color:var(--mut);margin:0 0 26px;max-width:46ch}
+.bento{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.bx{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:20px;box-shadow:0 10px 30px -18px rgba(18,40,106,.35)}
+.bx .ic{width:48px;height:48px;border-radius:15px;display:grid;place-items:center;font-size:24px;background:var(--gold);margin-bottom:14px}
+.bx h3{font-size:19px;margin-bottom:6px;line-height:1.15}.bx p{margin:0;font-size:14.5px;color:var(--mut)}
+.bx.big{grid-column:1/-1;background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;border:0;display:flex;gap:16px;align-items:center}
+.bx.big p{color:#dbe3ff}.bx.big .ic{margin:0;flex:none;width:60px;height:60px;font-size:30px}
+.bx.red{background:linear-gradient(135deg,#c4233a,var(--red));color:#fff;border:0}.bx.red p{color:#ffe0e4}.bx.red .ic{background:#fff}
+.ba{display:grid;gap:12px}.ba>div{border-radius:26px;padding:22px}
+.ba .b{background:var(--card);border:1px dashed var(--red)}.ba .a{background:var(--blue);color:#fff}
+.ba h3{font-size:21px;margin-bottom:10px}.ba .b h3{color:var(--red)}.ba .a h3{color:var(--gold)}
+.ba ul{margin:0;padding:0;list-style:none}.ba li{padding:6px 0 6px 26px;position:relative}
+.ba .b li:before{content:"✕";position:absolute;left:0;color:var(--red);font-weight:700}.ba .a li:before{content:"✓";position:absolute;left:0;color:#3ddc84;font-weight:700}
+.steps3{display:grid;gap:0;counter-reset:s}
+.st{display:flex;gap:16px;padding-bottom:26px;position:relative}
+.st:not(:last-child):before{content:"";position:absolute;left:21px;top:46px;bottom:4px;width:2px;background:var(--line)}
+.st i{flex:none;width:44px;height:44px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font:800 19px Fraunces,serif;font-style:normal}
+.st h3{font-size:20px;margin-bottom:3px}.st p{margin:0;color:var(--mut)}
+.quote{margin-top:72px;background:radial-gradient(90% 120% at 100% 100%,#ffcf5a 0,transparent 55%),var(--red);color:#fff;border-radius:32px;padding:38px 26px}
+.quote h2{color:#fff;font-size:clamp(30px,8.5vw,40px);max-width:12ch}.quote p{margin:0;max-width:30ch;font-size:17px}
+form{background:var(--card);border:1px solid var(--line);border-radius:32px;padding:24px 20px;box-shadow:0 30px 60px -30px rgba(18,40,106,.5)}
+.bar{display:flex;gap:6px;margin-bottom:20px}.bar i{flex:1;height:6px;border-radius:9px;background:var(--line);transition:.3s}.bar i.on{background:var(--red)}
+.step{display:none}.step.show{display:block}.step h3{font-size:24px;color:var(--blue2)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .step h3{color:var(--gold)}}
+label{display:block;font-weight:700;margin:16px 0 6px;font-size:15px}
+input,select,textarea{width:100%;font:inherit;padding:14px 15px;border-radius:15px;border:1.5px solid var(--line);background:var(--cream);color:var(--ink)}
+textarea{min-height:170px;resize:vertical}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.chip{display:flex;gap:8px;align-items:center;padding:12px;border-radius:14px;border:1.5px solid var(--line);background:var(--cream);cursor:pointer;font:500 14px 'DM Sans',sans-serif;text-align:left;color:var(--ink);transition:.15s}
+.chip.sel{border-color:var(--red);background:var(--red);color:#fff;transform:scale(1.02)}
+.nav{display:flex;gap:10px;margin-top:24px}.ghost{background:transparent;border:1.5px solid var(--line);color:var(--ink);box-shadow:none;padding:14px 20px}
+.err{color:var(--red);font-size:14px;min-height:20px;margin-top:10px;font-weight:700}
+.wa{background:linear-gradient(180deg,#2fc36b,#1fa855);color:#fff;box-shadow:0 10px 24px rgba(31,168,85,.35)}
+footer{text-align:center;padding:48px 20px 40px;font-size:14px;color:var(--mut)}
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:60;width:58px;height:58px;border-radius:50%;background:#1fa855;display:grid;place-items:center;font-size:28px;text-decoration:none;box-shadow:0 10px 24px rgba(31,168,85,.5)}
+
+/* ===== regra 60-30-10: 60% creme (fundo e cartões), 30% azul (topo, hero, faixa, blocos), 10% dourado (botões e destaques) ===== */
+:root{--red:#2447b8}
+.hero{background:radial-gradient(120% 80% at 85% 10%,#2d54cc 0,transparent 55%),radial-gradient(80% 60% at 0% 100%,#0a1a52 0,transparent 60%),var(--blue)}
+.badge b{background:var(--gold)}
+.band{background:var(--blue);color:#fbf4e2}
+.quote{background:radial-gradient(90% 120% at 100% 100%,rgba(240,180,41,.5) 0,transparent 55%),var(--blue)}
+.bx.red{background:linear-gradient(135deg,#1c3a96,var(--blue2))}
+.ba .b{border-color:var(--mut)}.ba .b li:before{color:var(--mut)}.ba .a li:before{color:var(--gold)}
+.bar i.on{background:var(--gold)}
+.fab{background:var(--gold);color:var(--blue);box-shadow:0 10px 24px rgba(240,180,41,.45)}
+.wa{background:linear-gradient(180deg,#ffd36b,var(--gold));color:var(--blue);box-shadow:0 10px 24px rgba(240,180,41,.35)}
+.err{color:#b3261e}::placeholder{color:var(--mut);opacity:1}
+:focus-visible{outline:3px solid var(--blue2);outline-offset:3px}.hero :focus-visible,.top :focus-visible{outline-color:#fff}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .eyebrow{color:var(--gold)}}:root[data-theme="dark"] .eyebrow{color:var(--gold)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .err{color:#ff9b93}}:root[data-theme="dark"] .err{color:#ff9b93}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) :focus-visible{outline-color:var(--gold)}}:root[data-theme="dark"] :focus-visible{outline-color:var(--gold)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .lg a,.legal a,.ckb a{color:var(--gold)}}:root[data-theme="dark"] .lg a,.legal a,.ckb a{color:var(--gold)}
+
+/* ===== 10 detalhes de design ===== */
+html{-webkit-tap-highlight-color:transparent}button,a{touch-action:manipulation}
+.hero .wrap>*{animation:up .7s cubic-bezier(.2,.9,.3,1.15) both}
+.hero .wrap>h1{animation:mask .8s cubic-bezier(.7,0,.2,1) .15s both}
+.hero .wrap>:nth-child(3){animation-delay:0.30s}.hero .wrap>:nth-child(4){animation-delay:0.40s}.hero .wrap>:nth-child(5){animation-delay:0.55s}.hero .wrap>:nth-child(6){animation-delay:0.70s}
+@keyframes up{from{opacity:0;transform:translateY(22px) scale(.96)}}
+@keyframes mask{from{clip-path:inset(-10% 100% -10% 0);transform:translateX(-14px)}to{clip-path:inset(-10% -2% -10% 0)}}
+.hero .btn,.fab{position:relative}.fab{position:fixed}
+.hero .btn::after,.fab::after{content:"";position:absolute;inset:0;border-radius:inherit;animation:ring 2.4s ease-out infinite;pointer-events:none}
+@keyframes ring{0%{box-shadow:0 0 0 0 rgba(240,180,41,.6)}70%,100%{box-shadow:0 0 0 16px rgba(240,180,41,0)}}
+.hero .ex{font-size:13px;opacity:.75;margin:22px 0 0;text-align:center;max-width:none}
+.btn{min-height:52px;transition:transform .3s cubic-bezier(.34,1.56,.64,1)}.btn.ok{animation:confirm .4s cubic-bezier(.34,1.56,.64,1)}
+@keyframes confirm{40%{transform:scale(1.07)}70%{transform:scale(.97)}}
+.pill{min-height:44px;display:inline-flex;align-items:center}.fab{width:64px;height:64px}
+input,select{min-height:50px}
+.chip{min-height:48px;transition:transform .3s cubic-bezier(.34,1.56,.64,1),background .2s,color .2s,border-color .2s}.chip:active{transform:scale(.94)}
+.chip.sel::before{content:"✓";animation:blurIn .35s both}
+@keyframes blurIn{from{opacity:0;filter:blur(8px);transform:scale(.4)}to{opacity:1;filter:blur(0);transform:none}}
+#areas .chip.mx{display:none}#areas.all .chip.mx{display:flex;animation:up .35s both}.chip.more{grid-column:1/-1;justify-content:center;font-weight:700}
+.step.show{animation:stepIn .4s cubic-bezier(.34,1.3,.64,1)}@keyframes stepIn{from{opacity:0;transform:translateX(24px)}}
+.mo .bx,.mo .st,.mo .ba>div,.mo .quote,.mo form{opacity:0;transform:translateY(16px);transition:opacity .35s,transform .4s cubic-bezier(.34,1.3,.64,1)}
+.mo .bx.on,.mo .st.on,.mo .ba>div.on,.mo .quote.on,.mo form.on{opacity:1;transform:none}
+.mo section h2{clip-path:inset(-10% 100% -10% 0);transition:clip-path .6s cubic-bezier(.7,0,.2,1)}.mo section.on h2{clip-path:inset(-10% -2% -10% 0)}
+.mo .bx .ic{filter:blur(8px);transition:filter .5s .15s}.mo .bx.on .ic{filter:none}
+.bx[role=button]{cursor:pointer}.bx .more{max-height:0;overflow:hidden;opacity:0;margin:0;transition:max-height .35s,opacity .25s,margin .3s}
+.bx.open .more{max-height:90px;opacity:1;margin-top:8px}
+.bento.hasopen .bx:not(.open){opacity:.45;transform:scale(.97)}
+dialog{border:0;padding:20px 18px calc(20px + env(safe-area-inset-bottom,0px));width:min(560px,100%);max-width:100%;max-height:90vh;margin:auto auto 0;border-radius:26px 26px 0 0;background:var(--card);color:var(--ink)}
+@media(min-width:600px){dialog{margin:auto;border-radius:26px}}
+dialog[open]{animation:sheet .38s cubic-bezier(.34,1.3,.64,1)}
+dialog[open]::backdrop{background:rgba(5,10,25,.68);backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px);animation:dim .3s both}
+@keyframes sheet{from{transform:translateY(40px);opacity:0}}@keyframes dim{from{background:rgba(5,10,25,0);backdrop-filter:blur(0)}}
+.dh{display:flex;justify-content:space-between;align-items:center}.dh h2{font-size:1.6rem}.dh button{background:none;border:0;color:var(--ink);font-size:1.3rem;min-width:48px;min-height:48px;cursor:pointer}
+.dbody{overflow:auto;max-height:68vh}.dbody h3{font-size:1.15rem;margin:16px 0 4px}.dbody p{margin:0 0 8px}.dbody small{color:var(--mut)}
+/* ===== legal + acessibilidade ===== */
+.skip{position:absolute;left:8px;top:-80px;z-index:90;background:var(--blue);color:#fff;padding:12px 18px;border-radius:0 0 12px 12px;font-weight:700}.skip:focus{top:env(safe-area-inset-top,0px)}
+.lg{display:flex!important;gap:12px;align-items:flex-start;font-weight:400!important;font-size:14px!important;margin:18px 0 0!important}
+.lg input{width:24px!important;height:24px;min-height:0!important;padding:0!important;margin:2px 0 0!important;flex:none}
+.lg a,.legal a,.ckb a{color:var(--blue2);font-weight:700}
+.ckb{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:70;max-width:560px;margin:0 auto;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:20px;padding:16px;box-shadow:0 10px 30px rgba(0,0,0,.3);animation:sheet .4s cubic-bezier(.34,1.3,.64,1)}
+.ckb[hidden]{display:none}.ckb p{margin:0 0 12px;font-size:14px}.ckb button{min-height:48px;padding:0 24px;border:0;border-radius:14px;background:var(--blue);color:#fff;font:700 16px 'DM Sans',sans-serif;cursor:pointer}
+footer address{font-style:normal;margin-top:14px;line-height:1.6}.legal{display:flex;flex-wrap:wrap;gap:2px 16px;justify-content:center;margin-top:14px}.legal a{display:inline-block;padding:12px 4px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body><a class="skip" href="#orcamento">Pular para o orçamento</a>
+<div class="top"><div class="wrap"><div class="logo"><i>V</i><div>Visualiza<small>Branding e Cardápios</small></div></div><a class="pill" href="#orcamento">Orçamento</a></div></div>
+<header class="hero">
+<div class="bgfx" id="bgfx" aria-hidden="true"></div>
+<div class="wrap">
+<span class="badge"><b></b>Olá, tudo bem? Vamos conversar</span>
+<h1>Vamos criar seu cardápio digital?</h1>
+<p>Sua loja mais bonita, organizada e pronta para receber pedidos pelo WhatsApp.</p>
+<a class="btn" href="#orcamento">Quero o meu cardápio</a>
+<div class="stage" aria-hidden="true">
+<div class="float f1">🔔 Novo pedido!<small>2 itens · R$ 40</small></div>
+<div class="phone"><div class="screen">
+<div class="sh"><b>Sabor da Casa</b><em>Aberto</em></div>
+<div class="cats"><span>Lanches</span><span>Bebidas</span><span>Combos</span></div>
+<div class="item"><em>🍔</em><div>X-Burger Artesanal<small>Pão brioche, blend 160g</small></div><strong>R$ 24</strong></div>
+<div class="item"><em>🍟</em><div>Batata Crocante<small>Porção grande</small></div><strong>R$ 16</strong></div>
+<div class="item"><em>🥤</em><div>Suco Natural<small>500 ml</small></div><strong>R$ 9</strong></div>
+<div class="order">Pedir no WhatsApp</div>
+</div></div>
+<div class="float f2">✨ Loja no link<small>Cliente abre em segundos</small></div>
+</div><p class="ex">Exemplo ilustrativo. Sem depoimentos inventados.</p>
+</div>
+</header>
+<div class="band" aria-hidden="true"><div>Lanchonete ✦ Padaria ✦ Barbearia ✦ Floricultura ✦ Pet shop ✦ Pizzaria ✦ Salão ✦ Confeitaria ✦ Restaurante ✦ Dentista ✦ Lanchonete ✦ Padaria ✦ Barbearia ✦ Floricultura ✦ Pet shop ✦ Pizzaria ✦ Salão ✦ Confeitaria ✦ Restaurante ✦ Dentista ✦ </div></div>
+<main class="wrap" id="main">
+<section>
+<p class="eyebrow">Por que ter um cardápio digital</p>
+<h2>Sua loja vai ficar muito melhor</h2>
+<p class="lead">Foto torta, papel rasgado e preço velho afastam clientes. Um cardápio bem feito passa confiança e dá vontade de pedir.</p>
+<div class="ba">
+<div class="b"><h3>Hoje, talvez assim</h3><ul><li>Cardápio em papel ou foto torta</li><li>Cliente pergunta preço toda hora</li><li>Pedido perdido no meio das mensagens</li></ul></div>
+<div class="a"><h3>Com a Visualiza</h3><ul><li>Cardápio colorido, com fotos e preços</li><li>Cliente vê tudo sozinho pelo celular</li><li>Pedido chega organizado no WhatsApp</li></ul></div>
+</div>
+</section>
+<section>
+<p class="eyebrow">O que muda</p>
+<h2>Mais vendas, menos bagunça</h2>
+<div class="bento">
+<div class="bx big"><div class="ic">📲</div><div><h3>Pedidos direto no WhatsApp</h3><p>O cliente escolhe, toca e o pedido chega pronto para você.</p></div></div>
+<div class="bx"><div class="ic">✨</div><h3>Visual profissional</h3><p>Design com a cara da sua marca.</p></div>
+<div class="bx red"><div class="ic">📈</div><h3>Mais vontade de pedir</h3><p>Fotos e combos em destaque.</p></div>
+<div class="bx"><div class="ic">🔗</div><h3>Link e QR Code</h3><p>Na bio, na mesa e no balcão.</p></div>
+<div class="bx"><div class="ic">🔄</div><h3>Preço sempre certo</h3><p>Mudou? A gente atualiza.</p></div>
+</div>
+</section>
+<section>
+<p class="eyebrow">Como funciona</p>
+<h2>Do pedido ao link no ar</h2>
+<div class="steps3">
+<div class="st"><i>1</i><div><h3>Você conta o que precisa</h3><p>Preenche o formulário aqui embaixo em 1 minuto.</p></div></div>
+<div class="st"><i>2</i><div><h3>Eu crio o seu cardápio</h3><p>Com as cores, os produtos e o estilo do seu negócio.</p></div></div>
+<div class="st"><i>3</i><div><h3>Você divulga e vende</h3><p>Recebe o link e o QR Code para compartilhar.</p></div></div>
+</div>
+<div class="quote"><h2>Sua loja merece ser vista.</h2><p>Vamos deixar seu negócio mais bonito e pronto para vender.</p></div>
+</section>
+<section id="orcamento">
+<p class="eyebrow">Orçamento sem compromisso</p>
+<h2>Peça o seu agora</h2>
+<p class="lead">Responda rápido. A mensagem fica pronta e chega direto no meu WhatsApp.</p>
+<form id="f" onsubmit="return false">
+<div class="bar steps"><i class="on"></i><i></i><i></i><i></i></div>
+<div class="step show"><h3>Quem é você?</h3>
+<label for="nome">Seu nome</label><input id="nome" placeholder="Ex.: Maria Souza" autocomplete="name">
+<label for="neg">Nome do seu negócio</label><input id="neg" placeholder="Se tiver"></div>
+<div class="step"><h3>Qual é a sua área?</h3><p class="lead" style="margin:8px 0 14px">Escolha a que mais combina.</p><div class="grid" id="areas"></div></div>
+<div class="step"><h3>O que você precisa?</h3>
+<label for="tipo">Tipo</label><select id="tipo"><option>Cardápio digital</option><option>Cardápio digital + pedidos no WhatsApp</option><option>Cardápio + logo e identidade visual</option><option>Site completo</option></select>
+<label>Quer incluir algo mais?</label><div class="grid" id="extras"></div>
+<label for="prazo">Para quando?</label><select id="prazo"><option>Urgente (até 3 dias)</option><option>Esta semana</option><option>Em até 15 dias</option><option>Sem pressa</option></select></div>
+<div class="step"><h3>Confira e envie</h3><p class="lead" style="margin:8px 0 0">Pode mudar o que quiser antes de enviar.</p><label for="msg">Mensagem</label><textarea id="msg"></textarea><button type="button" class="chip" id="redo" style="margin-top:10px">Refazer mensagem automática</button><label class="lg"><input type="checkbox" id="lgpd"><span>Li e concordo com a <a href="#priv" data-doc="priv">Política de Privacidade</a> e os <a href="#terms" data-doc="terms">Termos de Uso</a>.</span></label></div>
+<div class="err" id="err" role="alert"></div>
+<div class="nav"><button type="button" class="btn ghost" id="back" hidden>Voltar</button><button type="button" class="btn" id="next" style="flex:1">Continuar</button></div>
+</form>
+</section>
+</main>
+<footer>Visualiza · Branding e Cardápios<address id="emp"></address><div class="legal" role="navigation" aria-label="Documentos legais"><a href="#priv" data-doc="priv">Privacidade</a><a href="#terms" data-doc="terms">Termos de uso</a><a href="#cook" data-doc="cook">Cookies</a><a href="#refund" data-doc="refund">Reembolso</a></div></footer>
+<a class="fab" id="fab" href="#orcamento" aria-label="Pedir orçamento">💬</a>
+<script>
+var WHATS="5583920062638"; // (83) 92006-2638
+var areas=[["🍔","Lanchonete"],["🍕","Pizzaria"],["🥖","Padaria"],["🍰","Confeitaria"],["🍣","Restaurante"],["☕","Cafeteria"],["💈","Barbearia"],["💇","Salão"],["🌷","Floricultura"],["🐾","Pet shop"],["🦷","Dentista"],["⚖️","Advogada"],["🧠","Psicóloga"],["📷","Fotógrafo"],["📐","Arquiteta"],["💪","Personal"],["🚀","Empreendedor"],["✏️","Outra profissão"]];
+var extras=["Logo nova","QR Code","Pedidos no WhatsApp","Fotos dos produtos","Link para o Instagram","Domínio próprio"];
+var area="",ex=[],step=0,edited=false;
+function $(i){return document.getElementById(i)}
+(function(){var E=["🍔","🦷","💈","🌷","⚖️","📷","🧠","🥖","🐾","📐","💪","🚀","🍕","☕","💇","🍰"],W=["cardápio","pedidos","vendas","sua marca","mais clientes","WhatsApp"],h=$("bgfx"),k=0;
+function r(){k=(k*9301+49297)%233280;return k/233280}
+E.forEach(function(e,i){var s=document.createElement("span"),d=r(),z=14+d*34;
+s.textContent=e;s.style.cssText="left:"+(r()*90)+"%;top:"+(r()*96)+"%;font-size:"+z+"px;filter:blur("+(d>.7?3.5:d>.4?1.5:0)+"px);opacity:"+(.22+d*.45)+";--t:"+(5+r()*6)+"s;--dx:"+((r()-.5)*40)+"px;--dy:"+((r()-.5)*50)+"px;--r:"+((r()-.5)*30)+"deg";h.appendChild(s)});
+W.forEach(function(t,i){var s=document.createElement("span");s.className="w";s.textContent=t;s.style.cssText="left:"+(r()*60-5)+"%;top:"+(8+i*15+r()*6)+"%;--s:"+(26+r()*30)+"px;filter:blur(5px);opacity:.14;--t:"+(8+r()*5)+"s;--dx:"+((r()-.5)*50)+"px;--dy:0px;--r:0deg";h.appendChild(s)})})();
+function chip(t,cls){var b=document.createElement("button");b.type="button";b.className="chip";b.textContent=t;return b}
+areas.forEach(function(a){var b=chip(a[0]+" "+a[1]);b.onclick=function(){[].forEach.call($("areas").children,function(c){c.classList.remove("sel")});b.classList.add("sel");area=a[1]};$("areas").appendChild(b)});
+extras.forEach(function(e){var b=chip(e);b.onclick=function(){b.classList.toggle("sel");var i=ex.indexOf(e);i>-1?ex.splice(i,1):ex.push(e)};$("extras").appendChild(b)});
+function build(){var n=$("nome").value.trim(),g=$("neg").value.trim();
+$("msg").value="Olá! Meu nome é "+n+(g?" e tenho o negócio "+g:"")+".\nMinha área: "+area+".\nQuero um orçamento de: "+$("tipo").value+(ex.length?"\nTambém quero: "+ex.join(", "):"")+"\nPrazo: "+$("prazo").value+".\nVim pela página \"Vamos criar seu cardápio digital?\". Pode me passar valores?"}
+function show(){var s=document.querySelectorAll(".step");s.forEach(function(x,i){x.classList.toggle("show",i===step)});
+document.querySelectorAll(".bar i").forEach(function(x,i){x.classList.toggle("on",i<=step)});
+$("back").hidden=step===0;$("next").textContent=step===3?"Enviar no WhatsApp":"Continuar";$("next").className=step===3?"btn wa":"btn";$("next").style.flex="1";
+$("err").textContent="";if(step===3&&!edited)build();if(step>0)$("f").scrollIntoView({block:"start"})}
+$("msg").oninput=function(){edited=true};
+$("redo").onclick=function(){edited=false;build()};
+$("back").onclick=function(){if(step>0){step--;show()}};
+$("next").onclick=function(){
+ if(step===0&&!$("nome").value.trim()){$("err").textContent="Digite seu nome para continuar.";return}
+ if(step===1&&!area){$("err").textContent="Escolha uma área para continuar.";return}
+ if(step===3){window.open("https://wa.me/"+WHATS+"?text="+encodeURIComponent($("msg").value),"_blank");return}
+ step++;show()};
+</script>
+<div class="ckb" id="ckb" role="region" aria-label="Aviso de cookies" hidden><p>Esta página não usa cookies de publicidade nem de rastreamento. Guardamos só a sua resposta a este aviso. <a href="#cook" data-doc="cook">Política de cookies</a></p><button type="button" id="ckok">Entendi</button></div><dialog id="doc" aria-labelledby="dt"><div class="dh"><h2 id="dt"></h2><button type="button" id="dx" aria-label="Fechar">✕</button></div><div class="dbody" id="db" tabindex="0"></div></dialog><script>
+(function(){
+var EMP={nome:"Visualiza · Branding e Cardápios",razao:"",cnpj:"",end:"",tel:"(83) 92006-2638",email:"",horario:""};
+var N="Visualiza",$=function(i){return document.getElementById(i)},RM=matchMedia("(prefers-reduced-motion:reduce)").matches;
+var DOCS={
+priv:["Política de Privacidade",[
+["Quem somos","Esta página é da "+N+", responsável pelo tratamento dos seus dados (controladora), conforme a LGPD (Lei 13.709/2018). Contato: WhatsApp "+EMP.tel+(EMP.email?" ou "+EMP.email:"")+"."],
+["Dados que coletamos","Só o necessário para fazer o orçamento: seu nome, o nome do negócio (opcional), a área, o tipo de serviço, extras, o prazo e a mensagem que você revisar. Não pedimos CPF, e-mail nem senha."],
+["Para que usamos","Para responder ao seu pedido de orçamento, combinar valores e prazos (procedimentos preliminares de contrato) e cumprir obrigações legais."],
+["Como os dados são enviados","Esta página não grava nada em servidor. Ao tocar em enviar, a mensagem abre no WhatsApp e passa a seguir a política dele. Você pode editar a mensagem antes de enviar."],
+["Compartilhamento","Não vendemos seus dados. A página carrega fontes do Google Fonts, que pode receber seu endereço IP."],
+["Por quanto tempo","Guardamos a conversa pelo tempo necessário para o atendimento, o contrato e obrigações fiscais e legais."],
+["Seus direitos","Você pode pedir confirmação do tratamento, acesso, correção, anonimização ou eliminação, portabilidade e informação sobre compartilhamento, e retirar o consentimento quando quiser (art. 18 da LGPD). Fale conosco pelo WhatsApp. Você também pode reclamar à ANPD."],
+["Crianças e segurança","Não coletamos dados de crianças de propósito. Pedimos só o necessário e não guardamos dados nesta página."],
+["Atualizações","Podemos atualizar esta política. Versão de dezembro de 2026."]]],
+terms:["Termos de Uso",[
+["Aceite","Ao usar esta página você concorda com estes termos. Se não concordar, não use o formulário."],
+["O que é","Uma página de apresentação dos serviços de cardápio digital da "+N+". O formulário só prepara uma mensagem para o WhatsApp; enviar não é contratar."],
+["Orçamento e contratação","O orçamento é sem compromisso. Valores, prazos e entregas valem depois de combinados por escrito na conversa."],
+["Seu conteúdo e imagens","Logos, fotos, textos e preços que você enviar: você declara ter o direito de usá-los. Os direitos sobre a arte final seguem o que for combinado por escrito. Não copie textos ou visuais desta página sem permissão."],
+["Responsabilidade do seu negócio","Cada negócio é responsável pelas informações do próprio cardápio: preços, alergênicos, atendimento e propaganda verdadeira. Bebidas alcoólicas: venda proibida para menores de 18 anos."],
+["Exemplos e depoimentos","O celular e os pedidos mostrados aqui são exemplos ilustrativos. Não exibimos depoimentos ou avaliações inventados."],
+["Lei aplicável","Valem as leis brasileiras, incluindo o Código de Defesa do Consumidor (Lei 8.078/1990), a LGPD (Lei 13.709/2018) e o Marco Civil da Internet (Lei 12.965/2014). Para o consumidor, o foro é o do seu domicílio."]]],
+cook:["Política de Cookies",[
+["O que são","Cookies são pequenos arquivos que os sites guardam no aparelho. Esta página usa o armazenamento local do navegador, de forma parecida."],
+["O que guardamos","Só a sua resposta a este aviso de cookies. O formulário não salva o que você digita."],
+["O que não usamos","Não usamos cookies de publicidade, análise de visitas (analytics), pixels de rastreamento nem perfis de comportamento. Se um dia usarmos, pediremos o seu consentimento antes."],
+["Serviços de terceiros","Para abrir a página, o navegador busca fontes do Google Fonts, que pode registrar seu endereço IP. O WhatsApp só entra quando você toca para enviar."],
+["Como apagar","Limpe os dados do site nas configurações do navegador."]]],
+refund:["Cancelamento e Reembolso",[
+["Antes de começar","Se o trabalho ainda não começou, você cancela sem custo. Avise pelo WhatsApp."],
+["Depois de começar","O valor devido é proporcional ao que já foi feito, combinado por escrito na conversa."],
+["Problema na entrega","Peça os ajustes combinados no orçamento. Se não for possível resolver, devolvemos o valor correspondente."],
+["Como devolvemos","Pelo mesmo meio de pagamento, no prazo combinado no atendimento."],
+["Seus direitos","Esta política não reduz os direitos do Código de Defesa do Consumidor, inclusive o de arrependimento em contratações feitas à distância, quando aplicável."]]]};
+var dd=$("doc");
+function openDoc(k){var d=DOCS[k];if(!d)return;$("dt").textContent=d[0];$("db").innerHTML=d[1].map(function(x){return "<h3>"+x[0]+"</h3><p>"+x[1]+"</p>"}).join("")+"<small>Atualizado em dezembro de 2026.</small>";$("db").scrollTop=0;if(!dd.open)dd.showModal()}
+document.addEventListener("click",function(e){var a=e.target.closest("[data-doc]");if(a){e.preventDefault();openDoc(a.dataset.doc)}});
+$("dx").onclick=function(){dd.close()};
+dd.addEventListener("click",function(e){var r=dd.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dd.close()});
+$("emp").innerHTML=[EMP.razao||EMP.nome,EMP.cnpj&&"CNPJ: "+EMP.cnpj,EMP.end,"WhatsApp: "+EMP.tel,EMP.email,EMP.horario].filter(Boolean).join("<br>");
+var kb=$("ckb");try{if(!localStorage.getItem("vz:ck"))kb.hidden=false}catch(e){kb.hidden=false}
+$("ckok").onclick=function(){kb.hidden=true;try{localStorage.setItem("vz:ck","1")}catch(e){}};
+/* consentimento no formulário */
+$("lgpd").onchange=function(){$("err").textContent=""};
+$("next").addEventListener("click",function(e){if(!this.classList.contains("wa")||$("lgpd").checked)return;e.preventDefault();e.stopImmediatePropagation();$("err").textContent="Marque que você leu a Política de Privacidade para enviar.";$("lgpd").focus()},true);
+$("next").addEventListener("click",function(){var b=this;b.classList.remove("ok");void b.offsetWidth;b.classList.add("ok");setTimeout(function(){b.classList.remove("ok")},500)});
+$("f").addEventListener("keydown",function(e){if(e.key=="Enter"&&e.target.tagName=="INPUT"){e.preventDefault();$("next").click()}});
+var _sh=show;show=function(){_sh();var h=document.querySelector(".step.show h3");h.tabIndex=-1;h.focus({preventScroll:true})};
+document.addEventListener("click",function(e){if(e.target.closest(".chip")&&e.target.closest("#areas,#extras"))document.querySelectorAll("#areas .chip,#extras .chip").forEach(function(c){if(!c.classList.contains("more"))c.setAttribute("aria-pressed",c.classList.contains("sel"))})});
+/* menos opções de uma vez (Hick) */
+var ar=$("areas");[].slice.call(ar.children).slice(6).forEach(function(c){c.classList.add("mx")});
+var mo=document.createElement("button");mo.type="button";mo.className="chip more";mo.textContent="＋ Mais áreas";mo.setAttribute("aria-expanded","false");
+mo.onclick=function(){var o=ar.classList.toggle("all");mo.setAttribute("aria-expanded",o);mo.textContent=o?"－ Menos áreas":"＋ Mais áreas"};ar.appendChild(mo);
+/* expandir o cartão */
+var MORE={"Pedidos direto no WhatsApp":"O pedido chega organizado, sem se perder no meio das mensagens.","Visual profissional":"Usamos as cores, o estilo e os produtos do seu negócio.","Mais vontade de pedir":"Fotos e combos ficam em destaque para chamar atenção.","Link e QR Code":"Compartilhe o link no Instagram e imprima o QR Code para mesa e balcão.","Preço sempre certo":"Avise e a gente atualiza o cardápio para você."};
+var bt=document.querySelector(".bento");
+[].forEach.call(bt.children,function(c){var h=c.querySelector("h3"),t=MORE[h.textContent];if(!t)return;var p=document.createElement("p");p.className="more";p.textContent=t;(c.querySelector("div:not(.ic)")||c).appendChild(p);c.setAttribute("role","button");c.tabIndex=0;c.setAttribute("aria-expanded","false");
+function tg(){var o=!c.classList.contains("open");[].forEach.call(bt.children,function(x){x.classList.remove("open");x.setAttribute("aria-expanded","false")});if(o){c.classList.add("open");c.setAttribute("aria-expanded","true")}bt.classList.toggle("hasopen",o)}
+c.onclick=tg;c.onkeydown=function(e){if(e.key=="Enter"||e.key==" "){e.preventDefault();tg()}}});
+/* revelar ao rolar */
+if("IntersectionObserver" in window&&!RM){document.documentElement.classList.add("mo");
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("on");io.unobserve(x.target)}})},{rootMargin:"0px 0px -6% 0px"});
+document.querySelectorAll("section").forEach(function(s){io.observe(s)});
+document.querySelectorAll(".bx,.st,.ba>div,.quote,form").forEach(function(el,i){el.style.transitionDelay=Math.min(i%5,4)*50+"ms";io.observe(el)})}
+})();
+</script>
+</body>
+</html>
